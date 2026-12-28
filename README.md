@@ -32,5 +32,5 @@ MIT License. Created by [Adel Battah](https://www.agensi.io/creators/adel-battah
 
 ### Want All 4 Founder & SaaS Shield Skills in One 60-Second Install?
 - **Free 10-Point Founder & Cloud Checklist ($0):** https://adelbattah.github.io/saas-shield/
-- **Complete 4-Skill Bundle ($39 — Save $40):** https://adelbattah.github.io/saas-shield/#pricing
+- **Complete 4-Skill Bundle ($39, Save $29.97):** https://adelbattah.github.io/#pricing
 - **Individual Skills on Agensi.io:** https://www.agensi.io/creators/adel-battah
